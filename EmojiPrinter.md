@@ -32,7 +32,7 @@ Returns the emoji itself and does not print it. Similar to the .type() function
 
 Prints the entire dictionary showing what keys go to what values.
 
-#EmojiList Class
+# EmojiList Class
 
 ## Usage
 
