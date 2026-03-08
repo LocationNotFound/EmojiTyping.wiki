@@ -12,9 +12,17 @@ write the name of the emoji or use the .help() function
 The return_ascii function is used to return the raw ascii code of the emoji, 
 not the emoji itself for some codes.
 
+## emoji_fr_ascii(ascii)
+
+Returns any emoji from the ascii. Note that chr(your_ascii) may be faster.
+
 ## random()
 
 This function will return a random emoji from the emoji_list dictionary.
+
+## random_list(length)
+
+Returns a list with random items. The length is chosen by `length` parameter.
 
 ## get(key)
 
