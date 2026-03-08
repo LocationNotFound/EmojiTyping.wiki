@@ -31,3 +31,11 @@ Returns the emoji itself and does not print it. Similar to the .type() function
 ## help()
 
 Prints the entire dictionary showing what keys go to what values.
+
+#EmojiList Class
+
+## Usage
+
+Is basically a copy of list, but it allows for the emojis to be set into the list at the definition.
+
+EmojiList.append_emoji() will come soon.
