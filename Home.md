@@ -5,4 +5,4 @@ This will be where I write and document functions and other things.
 
 ## Note!
 
-When downloading with pip, please note that proper importing is _from Emojitypes.typemoji import *_
+When downloaded, please note that proper importing in your program is `from Emojitypes.typemoji import *`
